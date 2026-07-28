@@ -145,7 +145,7 @@ O banco foi criado com **8 tabelas interligadas**
 
 <br><br>
 
-Os prints das 17 consultas SQL com seus respectivos resultados estão disponíveis na pasta [`print_queries/`](print_queries/).
+Os prints de como as funcionam as 17 consultas SQL com seus respectivos resultados estão disponíveis na pasta [`print_queries/`](print_queries/).
 
 <br>
 
