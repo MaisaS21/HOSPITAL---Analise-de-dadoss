@@ -153,7 +153,9 @@ Os prints das 17 consultas SQL com seus respectivos resultados estão disponíve
 Este projeto utiliza dados sintéticos gerados para fins de estudo. As análises e insights refletem padrões encontrados nesse cenário simulado.
 
 <br> 
+
 ----
 
 **Maisa S.** – estudante de Análise e Desenvolvimento de Sistemas  
-[LinkedIn](https://www.linkedin.com/in/maisa-silva-a503a0320/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maisa-silva-a503a0320/)
