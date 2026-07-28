@@ -37,11 +37,8 @@ O banco foi criado com **8 tabelas interligadas**
 - `consultas` é a tabela central que conecta ***pacientes***, ***médicos***, ***receitas*** e ***exames***
 - `pacientes` se relaciona com ***consultas*** e ***internações***
 - `medicos` se relaciona com ***consultas*** e ***especialidades***
----
 
-
-
-<br>
+<br><br>
 
 ## Análises realizadas <br>
 
@@ -55,9 +52,7 @@ O banco foi criado com **8 tabelas interligadas**
 | 6 | **Cancelamentos por plano de saúde** | Há diferença entre os planos? |
 | 7 | **Queixas por faixa etária** | Como as queixas variam com a idade |
 
-<br>
-
----
+<br><br>
 
 ## O que os dados mostraram
 
@@ -69,9 +64,7 @@ O banco foi criado com **8 tabelas interligadas**
 | **Queixas por idade** (Jovens: fadiga; Idosos: palpitações) | As queixas variam conforme a faixa etária, o que mostra que o atendimento não pode ser padronizado. |
 | **Cancelamentos por plano** (Variação de apenas 52 entre os planos) | O problema dos cancelamentos não está ligado a uma operadora específica, mas sim a fatores internos do hospital. |
 
-<br>
-
----
+<br><Br>
 
 ##  Tecnologias utilizadas
 <br>
@@ -82,10 +75,9 @@ O banco foi criado com **8 tabelas interligadas**
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visual-studio-code&logoColor=white)
 ![SQLTools](https://img.shields.io/badge/SQLTools-CC0000?logo=visual-studio-code&logoColor=white)   ➔ Para Execução das queries <br><br> 
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-FBBC04?style=flat&logo=google&logoColor=black)   ➔  Para Dashboard interativo <br><br>
+
 
----
-
-<br>
+<br><Br>
 
 ##  Estrutura do projeto
 │<br>
@@ -130,17 +122,14 @@ O banco foi criado com **8 tabelas interligadas**
 | **Python** | `sqlite3` | Para criar e popular o banco |
 | **Looker Studio** | Dashboard interativo | Para visualizar os resultados |
 
-<br>
-
----
+<br><br>
 
 ###  Dashboard e Relatório :
 
 Dashboard interativo --> [Abrir dashboard](https://datastudio.google.com/reporting/621d8534-f442-473f-b0d0-ae7113ec707c) <br>
 Relatório em PDF --> [Relatório completo](Relatorio_da_analise/RELATÓRIO%20-%20AN%C3%81LISE%20HOSPITALAR.pdf) |
-
----
-<br>
+
+<br><br>
 
 ## 🚀 Como executar
 
@@ -157,12 +146,14 @@ Os prints das 17 consultas SQL com seus respectivos resultados estão disponíve
 
 <br>
 
+----
+
 ### ⚠️ Observação
 
 Este projeto utiliza dados sintéticos gerados para fins de estudo. As análises e insights refletem padrões encontrados nesse cenário simulado.
 
-<br>
-
+<br> 
+----
 
 **Maisa S.** – estudante de Análise e Desenvolvimento de Sistemas  
 [LinkedIn](https://www.linkedin.com/in/maisa-silva-a503a0320/)
