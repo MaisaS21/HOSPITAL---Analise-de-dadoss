@@ -1,4 +1,4 @@
-#  HOSPITAL - Análise de Dados
+# 🏥  HOSPITAL - Análise de Dados
 
 > Projeto de análise de dados hospitalares desenvolvido com **SQL**, **Python** e **Looker Studio**. O projeto consiste na criação de um banco de dados sintético com 10.000 consultas, 20.000 pacientes, 500 médicos e 12 especialidades.
 
@@ -11,11 +11,13 @@
 ![Python](https://img.shields.io/badge/Python-3.x-green?logo=python&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-Dashboard-orange?logo=google&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visual-studio-code&logoColor=white)
+
 ---
+
 <br>
 
 
-## Estrutura do BANCO DE DADOS
+## 🗄️ Estrutura do BANCO DE DADOS
 
 O banco foi criado com **8 tabelas interligadas**
 
@@ -40,7 +42,7 @@ O banco foi criado com **8 tabelas interligadas**
 
 <br><br>
 
-## Análises realizadas <br>
+## 🔍 Análises realizadas <br>
 
 |  | Análise | O que responde |
 |----|---------|----------------|
@@ -54,7 +56,7 @@ O banco foi criado com **8 tabelas interligadas**
 
 <br><br>
 
-## O que os dados mostraram
+## 📌 O que os dados mostraram
 
 | Resultados | O que isso indica |
 |------------|-------------------|
@@ -66,7 +68,7 @@ O banco foi criado com **8 tabelas interligadas**
 
 <br><Br>
 
-##  Tecnologias utilizadas
+## 👩🏻‍💻 Tecnologias utilizadas
 <br>
 
 ![Python](https://img.shields.io/badge/Python-003B57?logo=python&logoColor=FFD43B)   ➔  Para Geração dos dados sintéticos <br><br>
@@ -79,7 +81,7 @@ O banco foi criado com **8 tabelas interligadas**
 
 <br><Br>
 
-##  Estrutura do projeto
+## 🗂️ Estrutura do projeto
 │<br>
 ├── README.md <br>
 ├── requirements.txt <br>
@@ -94,7 +96,7 @@ O banco foi criado com **8 tabelas interligadas**
 │   ├── 01_status_consultas.sql <br>
 │   ├── ... <br>
 │   └── 17_consultas_queixas_faixa_etaria.sql <br>
-│ <br
+│ <br>
 ├── Relatorio_da_analise/ <br>
 │   └── RELATÓRIO - ANÁLISE HOSPITALAR.pdf <br>
 │ <br>
@@ -124,14 +126,14 @@ O banco foi criado com **8 tabelas interligadas**
 
 <br><br>
 
-###  Dashboard e Relatório :
+### 📊 Dashboard e Relatório :
 
-Dashboard interativo --> [Abrir dashboard](https://datastudio.google.com/reporting/621d8534-f442-473f-b0d0-ae7113ec707c) <br>
-Relatório em PDF --> [Relatório completo](Relatorio_da_analise/RELATÓRIO%20-%20AN%C3%81LISE%20HOSPITALAR.pdf) |
+   Dashboard interativo --> [Abrir dashboard](https://datastudio.google.com/reporting/621d8534-f442-473f-b0d0-ae7113ec707c) <br>
+   Relatório em PDF --> [Relatório completo](Relatorio_da_analise/RELATÓRIO%20-%20AN%C3%81LISE%20HOSPITALAR.pdf) |
 
 <br><br>
 
-## 🚀 Como executar
+## ▶️ Como executar
 
 | Passo | Comando |
 |-------|---------|
