@@ -7,10 +7,13 @@
 <br>
 
 
-![SQL](https://img.shields.io/badge/SQL-SQLite-blue?logo=sqlite&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.x-green?logo=python&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-Dashboard-orange?logo=google&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visual-studio-code&logoColor=white)
+[![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=sqlite&logoColor=white003B57)
+
+[![VS Code]( https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white007ACC)
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=FFD43B)
+
+[![SQLTools](https://img.shields.io/badge/SQLTools-CC0000?style=flat&logo=visual-studio-code&logoColor=whiteCC0000)
 
 ---
 
